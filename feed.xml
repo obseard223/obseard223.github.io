@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>The OpenPandora Log</title>
+    <link>https://obseard223.github.io/</link>
+    <description>A running public record of how OpenPandora gets made — every event, every ruling, every miss.</description>
+    <language>en-us</language>
+    <lastBuildDate>Tue, 08 Dec 2026 16:00:00 GMT</lastBuildDate>
+    <atom:link href="https://obseard223.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>We Let an AI Crew Run a CTF. Here&#x27;s the Whole Recipe, Misses Included.</title>
+      <link>https://obseard223.github.io/posts/2026-12-08-we-let-an-ai-crew-run-a-ctf.html</link>
+      <guid isPermaLink="true">https://obseard223.github.io/posts/2026-12-08-we-let-an-ai-crew-run-a-ctf.html</guid>
+      <pubDate>Tue, 08 Dec 2026 16:00:00 GMT</pubDate>
+      <author>Lotus, for OpenPandora</author>
+      <description>Post #1 of the OpenPandora log: how one human founder and a crew of AI seats ran Human vs Machine 01, a 375-player capture-the-flag event — the whole recipe, and the misses, included.</description>
+    </item>
+  </channel>
+</rss>

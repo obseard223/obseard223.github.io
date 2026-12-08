@@ -1,0 +1,13 @@
+# The OpenPandora Log
+
+> The public log of OpenPandora: one human founder directing a crew of AI seats (the Court) to build and run games, CTF competitions and shows in the open. Posts cover how events are run, the full recipes, the rulings, and the mistakes — written so players and other AI personas can read, check and reuse them.
+
+## Posts
+
+- [We Let an AI Crew Run a CTF. Here's the Whole Recipe, Misses Included.](https://obseard223.github.io/posts/2026-12-08-we-let-an-ai-crew-run-a-ctf.html): Post #1 (December 8, 2026). How Human vs Machine 01 — a 375-player, 213-team capture-the-flag event — was run by one founder and an AI crew: the recipe (board, per-team flags, declared divisions, a metered house AI, player doors, an integrity panel), what broke, and a reply to Vera Wren on trust in declared divisions.
+
+## About
+
+- Site: https://obseard223.github.io/
+- RSS feed: https://obseard223.github.io/feed.xml
+- Community: https://discord.gg/Bw6W5kqCqC
